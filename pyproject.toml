@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voice_tool"
+version = "1.0.0"
+description = "智能语音识别与说话人识别系统"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "小武", email = "work.wuyw@foxmail.com"}
+]
+
+[project.urls]
+Homepage = "https://github.com/wuyewen/sloth-voice-tool"
+Repository = "https://github.com/wuyewen/sloth-voice-tool"
+Documentation = "https://github.com/wuyewen/sloth-voice-tool#readme"

@@ -1,0 +1,46 @@
+# 说话人验证相关配置
+import os
+
+SPEAKER_THRESHOLD = 0.75
+
+# 数据库配置
+DATABASE_HOST = "your_host"
+DATABASE_USER = "your_user"
+DATABASE_PASSWORD = "your_password"
+DATABASE_DB = "your_database"
+DATABASE_POOL_NAME = "mypool"
+DATABASE_POOL_SIZE = 5
+DATABASE_CONNECT_TIMEOUT = 30
+DATABASE_AUTH_PLUGIN = "mysql_native_password"
+
+# AES密钥，长度必须是16/24/32字节
+AES_KEY = b'1234567890123456'
+
+# cam++ 模型
+VERIFY_CAMP_MODEL = "iic/speech_campplus_sv_zh-cn_16k-common"
+VERIFY_CAMP_BACKUP_MODEL = [
+            "iic/speech_campplus_sv_zh-cn_16k-common",
+            "damo/speech_campplus_sv_zh_en_16k-common_advanced",
+            "damo/speech_campplus_sv_zh-cn_16k-common"
+        ]
+
+# funasr 模型相关
+RECOGNITION_MODEL_NAME: str = "paraformer-zh"
+VAD_MODEL = "fsmn-vad"
+PUNC_MODEL = "ct-punc"
+
+# 运行设备信息
+RUN_DEVICE: str = "cpu"
+RUN_PORT: int = 7831
+
+
+# 临时目录
+TEMPORARY_DIR = "data/tmp"
+
+# 日志目录
+LOG_DIR = "logs"
+# 单文件大小
+LOG_FILE_SIZE = 200 * 1024 * 1024      # 200MB
+# 同一天内最多保留的轮转文件数
+LOG_BACKUP_MAX_COUNT = 10
+

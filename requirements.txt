@@ -1,0 +1,45 @@
+# 解决冲突
+setuptools==44.1.1
+llvmlite==0.45.1
+
+# 核心依赖
+funasr>=1.0
+modelscope>=1.9.5
+modelscope-studio
+torch>=1.13.0
+torchaudio>=0.13.0
+transformers>=4.21.0
+gradio>=4.43.0
+
+# 音频处理
+soundfile
+librosa
+numpy==1.26.4
+scipy
+
+# 说话人识别
+scikit-learn
+faiss-cpu
+
+# 工具库
+requests
+tqdm
+pyyaml
+opencv-python
+psutil
+
+# 数据库
+mysql-connector-python
+
+# 加密
+pycryptodome
+
+# 接口
+flask==2.3.2
+flask-socketio==5.3.4
+
+# 可选：ONNX 支持（性能优化）
+onnxruntime
+funasr-onnx
+
+apscheduler
